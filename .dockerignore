@@ -1,0 +1,15 @@
+# 排除不需要打入 Cloud Run 容器的文件，大幅减小构建上下文体积
+.git
+.gitignore
+.nojekyll
+.DS_Store
+README.md
+
+# 根目录 14 册扫描 PDF（共 361 MB）；如需开启阅读器内「对照原页」打开 PDF，删除下面一行并取消 Dockerfile 中的对应注释
+*.pdf
+
+# 电子化流水线脚本、中间产物与原始校对资产（线上阅读器仅依赖 data/、assets/、export/）
+电子版/.work
+电子版/tools
+电子版/corrections
+电子版/swhy-digitize.skill
